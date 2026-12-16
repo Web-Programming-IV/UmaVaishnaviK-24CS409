@@ -53,6 +53,3 @@ Pick any experiment folder (`EXP 1` through `EXP 5`) and run its backend and fro
    Frontend runs at `http://localhost:5173`.
 4. **Stop the Servers:** Press `Ctrl + C` in each terminal.
 
-## Live Demo
-
-To be added after future deployment.
